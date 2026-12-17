@@ -5,7 +5,7 @@ import "./App.css";
 // የአሁኑን USD ወደ ETB ተመን እዚህ ቀይር
 const ETB_RATE = 135;
 const FREE_SHIPPING_USD = 120;
-const TELEGRAM_USERNAME = "your_telegram_username"; // የራስህን Telegram username ያስገቡ (ያለ @)
+const TELEGRAM_USERNAME = "Agizew1311"; // የራስህን Telegram username ያስገቡ (ያለ @)
 
 const TRANSLATIONS = {
   en: {
